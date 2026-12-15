@@ -1,0 +1,108 @@
+---
+
+layout: base.template.njk
+title: Demo to digitalservice
+navigation: true
+footer: true
+menu:
+  label: Demo
+  emoji: 📝
+  order: 10
+---
+
+<div class="container my-5">
+    <div class="btn-group mb-3" role="group" aria-label="URLs nach Status filtern" data-validator-filter>
+        <button class="btn btn-outline-dark active" type="button" data-filter="all" aria-pressed="true">Alle</button>
+        <button class="btn btn-outline-success" type="button" data-filter="success" aria-pressed="false">Sauber</button>
+        <button class="btn btn-outline-warning" type="button" data-filter="warning" aria-pressed="false">Warnung</button>
+        <button class="btn btn-outline-danger" type="button" data-filter="danger" aria-pressed="false">Fehler</button>
+    </div>
+    <div class="table-responsive rounded shadow-sm">
+        <table class="table table-hover align-middle mb-0" data-validator-table>
+            <thead class="table-dark">
+                <tr>
+                    <th scope="col">Status</th>
+                    <th scope="col">URL</th>
+                    <th scope="col" class="text-end">Vorkommen</th>
+                    <th scope="col" class="text-end">Verlinkt</th>
+                    <th scope="col" class="text-end">Links auf Seite</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for id,link in stats.details %}
+                {% set status = link.status | int %}
+                {% if status >= 200 and status < 300 %}
+                    {% set state = "success" %}
+                    {% set label = "Sauber" %}
+                {% elif status >= 300 and status < 400 or status == 0 %}
+                    {% set state = "warning" %}
+                    {% set label = "Warnung" %}
+                {% else %}
+                    {% set state = "danger" %}
+                    {% set label = "Fehler" %}
+                {% endif %}
+                <tr class="table-{{ state }}" data-status="{{ state }}">
+                    <td>
+                        <span class="badge text-bg-{{ state }}">{{ label }}</span>
+                        <span class="text-nowrap">HTTP {{ link.status }}</span>
+                    </td>
+                    <th scope="row" class="text-break">
+                        <a href="{{ link.url }}">{{ link.url }}</a>
+                        {% if link.logs and link.logs | length %}
+                        <div class="alert alert-warning mt-2 mb-0 fw-normal" role="note">
+                            <strong>Logs</strong>
+                            <ul class="mb-0 mt-1">
+                                {% for log in link.logs %}
+                                <li>{{ log }}</li>
+                                {% endfor %}
+                            </ul>
+                        </div>
+                        {% endif %}
+                        {% if "main" in link.tags %}
+                        <details class="mt-2" open>
+                            <summary>{{ link.urls | length }} Links auf dieser Seite</summary>
+                            {% if link.urls | length %}
+                            <ul class="mb-0 mt-2 fw-normal">
+                                {% for url in link.urls %}
+                                <li class="mb-1">
+                                    {% for childId,child in stats2.details %}
+                                    {% if child.url == url %}
+                                        {% set childStatus = child.status | int %}
+                                        {% if childStatus >= 200 and childStatus < 300 %}
+                                            {% set childState = "success" %}
+                                            {% set childLabel = "Sauber" %}
+                                        {% elif childStatus >= 300 and childStatus < 400 or childStatus == 0 %}
+                                            {% set childState = "warning" %}
+                                            {% set childLabel = "Warnung" %}
+                                        {% else %}
+                                            {% set childState = "danger" %}
+                                            {% set childLabel = "Fehler" %}
+                                        {% endif %}
+                                    <span class="badge text-bg-{{ childState }}">{{ childLabel }}</span>
+                                    <span class="text-nowrap">HTTP {{ child.status }}</span>
+                                    {% endif %}
+                                    {% endfor %}
+                                    <a href="{{ url }}">{{ url }}</a>
+                                </li>
+                                {% endfor %}
+                            </ul>
+                            {% endif %}
+                        </details>
+                        {% endif %}
+                    </th>
+                    <td class="text-end">{{ link.stats.all }}</td>
+                    <td class="text-end">{{ link.stats.referenced }}</td>
+                    <td class="text-end text-nowrap">
+                        {% if "main" in link.tags %}
+                        {{ link.urls | length }}
+                        {% else %}
+                        <span class="text-body-secondary">Nicht geprüft</span>
+                        {% endif %}
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</div>
+

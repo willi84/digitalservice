@@ -1,5 +1,6 @@
 // import 'vite/dynamic-import-polyfill'; // for prod mode
 import { activateServiceWorkerCheck } from '@robert.tools/atom-sw-status';
+import { activateValidatorTables } from './components/organisms/validator-table/validator-table';
 // import { activateServiceWorkerCheck } from './components/atoms/status-sw/status-sw.atom';
 import './_shared/index.css';
 
@@ -24,3 +25,4 @@ const initializeServiceWorker = async () => {
 };
 
 void initializeServiceWorker();
+activateValidatorTables();

@@ -1,0 +1,1593 @@
+{
+  "host": "https://digitalservice.bund.de",
+  "details": {
+    "wie-wir-arbeiten": {
+      "lastmod": "2026-12-10T11:33:08+00:00",
+      "url": "https://digitalservice.bund.de/wie-wir-arbeiten",
+      "id": "wie-wir-arbeiten",
+      "tags": [
+        "main"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "200",
+      "urls": [
+        "https://digitalservice.bund.de/blog/freiheit-und-vorgaben-in-der-entwicklung-wie-uns-delivery-prinzipien-leiten",
+        "https://digitalservice.bund.de/barrierefreiheit-sicherstellen"
+      ]
+    },
+    "blog:freiheit-und-vorgaben-in-der-entwicklung-wie-uns-delivery-prinzipien-leiten": {
+      "lastmod": "2026-12-10T11:33:08+00:00",
+      "url": "https://digitalservice.bund.de/blog/freiheit-und-vorgaben-in-der-entwicklung-wie-uns-delivery-prinzipien-leiten",
+      "id": "blog:freiheit-und-vorgaben-in-der-entwicklung-wie-uns-delivery-prinzipien-leiten",
+      "tags": [
+        "sub"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "200",
+      "urls": []
+    },
+    "barrierefreiheit-sicherstellen": {
+      "lastmod": "2026-12-10T11:33:08+00:00",
+      "url": "https://digitalservice.bund.de/barrierefreiheit-sicherstellen",
+      "id": "barrierefreiheit-sicherstellen",
+      "tags": [
+        "sub"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 2
+      },
+      "status": "200",
+      "urls": []
+    },
+    "wer-wir-sind": {
+      "lastmod": "2026-12-10T11:22:26+00:00",
+      "url": "https://digitalservice.bund.de/wer-wir-sind",
+      "id": "wer-wir-sind",
+      "tags": [
+        "main"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "200",
+      "urls": [
+        "https://digitalservice.bund.de/wer-wir-sind/auftrag",
+        "https://digitalservice.bund.de/wer-wir-sind/organisation",
+        "https://digitalservice.bund.de/wer-wir-sind/Meilensteine",
+        "https://digitalservice.bund.de/blog",
+        "https://digitalservice.bund.de/karriere"
+      ]
+    },
+    "wer-wir-sind:auftrag": {
+      "lastmod": "2026-12-10T11:22:26+00:00",
+      "url": "https://digitalservice.bund.de/wer-wir-sind/auftrag",
+      "id": "wer-wir-sind:auftrag",
+      "tags": [
+        "sub",
+        "main"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 2,
+        "referenced": 2
+      },
+      "status": "200",
+      "urls": []
+    },
+    "wer-wir-sind:organisation": {
+      "lastmod": "2026-12-10T11:22:26+00:00",
+      "url": "https://digitalservice.bund.de/wer-wir-sind/organisation",
+      "id": "wer-wir-sind:organisation",
+      "tags": [
+        "sub",
+        "main"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 2,
+        "referenced": 2
+      },
+      "status": "200",
+      "urls": []
+    },
+    "wer-wir-sind:Meilensteine": {
+      "lastmod": "2026-12-10T11:22:26+00:00",
+      "url": "https://digitalservice.bund.de/wer-wir-sind/Meilensteine",
+      "id": "wer-wir-sind:Meilensteine",
+      "tags": [
+        "sub"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "200",
+      "urls": []
+    },
+    "blog": {
+      "lastmod": "2026-12-10T11:22:26+00:00",
+      "url": "https://digitalservice.bund.de/blog",
+      "id": "blog",
+      "tags": [
+        "sub"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 3
+      },
+      "status": "200",
+      "urls": []
+    },
+    "karriere": {
+      "lastmod": "2026-12-10T11:22:26+00:00",
+      "url": "https://digitalservice.bund.de/karriere",
+      "id": "karriere",
+      "tags": [
+        "sub"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 2
+      },
+      "status": "200",
+      "urls": []
+    },
+    "wer-wir-sind:meilensteine": {
+      "lastmod": "2026-12-10T12:01:52+00:00",
+      "url": "https://digitalservice.bund.de/wer-wir-sind/meilensteine",
+      "id": "wer-wir-sind:meilensteine",
+      "tags": [
+        "main"
+      ],
+      "logs": [
+        "#Main found when fix closing tags"
+      ],
+      "stats": {
+        "all": 1,
+        "referenced": 0
+      },
+      "status": "200",
+      "urls": [
+        "https://www.digitale-verwaltung.de/SharedDocs/kurzmeldungen/Webs/DV/DE/2026/11_preis_servicestandard.html",
+        "https://hannover.gov.de/",
+        "https://region-hannover.gov.de/",
+        "https://www.mv-serviceportal.de/",
+        "https://www.service.justiz.de/nachlass",
+        "https://service.justiz.de/",
+        "https://service.justiz.de/",
+        "https://service.justiz.de/kontopfaendung",
+        "https://service.justiz.de/erbschein",
+        "https://www.recht.bund.de/bgbl/1/2025/221/VO.html",
+        "https://servicestandard.gov.de/din-spec-66336/",
+        "https://servicestandard.gov.de/",
+        "https://servicestandard.gov.de/",
+        "https://digitalservice.bund.de/projekte/neues-rechtsinformationsportal",
+        "https://testphase.rechtsinformationen.bund.de/",
+        "https://service.justiz.de/fluggastrechte",
+        "https://www.dinmedia.de/de/technische-regel/din-spec-66336/389553818",
+        "https://digitalservice.bund.de/digitalservice-demo-day-2025",
+        "https://service.justiz.de/prozesskostenhilfe",
+        "https://service.justiz.de/beratungshilfe",
+        "https://service.justiz.de/fluggastrechte",
+        "https://service.justiz.de/",
+        "https://www.onlinezugangsgesetz.de/Webs/OZG/DE/grundlagen/digitaltaugliche-gesetzgebung/digitalcheck-gesetze-tauglich-gestalten/entwicklung-digitalcheck/entwicklung-digitalcheck-node.html",
+        "https://www.onlinezugangsgesetz.de/SharedDocs/downloads/Webs/OZG/DE/PDFs/eckpunkte_digitalcheck_pdf.pdf;jsessionid=0678A6EFA7D2455E99F6731BC5F8636F.2_cid373?__blob=publicationFile&v=3",
+        "https://digitalservice.bund.de/fellowships/tech4germany",
+        "https://www.grundsteuererklaerung-fuer-privateigentum.de",
+        "https://gesundheitsamt-2025.de/agora",
+        "https://www.steuerlotse-rente.de/",
+        "https://digitalservice.bund.de/wer-wir-sind/organisation",
+        "https://digitalservice.bund.de/wer-wir-sind/auftrag",
+        "https://digitalservice.bund.de/blog",
+        "/",
+        "https://digitalservice.bund.de",
+        "https://digitalservice.bund.de/wer-wir-sind",
+        "https://digitalservice.bund.de/wie-wir-arbeiten",
+        "https://digitalservice.bund.de/projekte",
+        "https://digitalservice.bund.de/fellowships",
+        "https://digitalservice.bund.de/karriere",
+        "https://digitalservice.bund.de/blog",
+        "https://digitalservice.bund.de/presse",
+        "https://digitalservice.bund.de/presse/termine",
+        "https://digitalservice.bund.de/barrierefreiheit-sicherstellen",
+        "https://digitalservice.bund.de/transparenz",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/anfahrt-und-zugaenglichkeit",
+        "https://digitalservice.bund.de/leichte-sprache",
+        "https://digitalservice.bund.de/gebaerdensprache",
+        "https://digitalservice.bund.de/erklaerung-zur-barrierefreiheit",
+        "https://digitalservice.bund.de/newsletter",
+        "https://digitalservice.bund.de/impressum",
+        "https://digitalservice.bund.de/datenschutz",
+        "https://digitalservice.bund.de/footer-sitemap",
+        "https://bsky.app/profile/digitalservice.bund.de",
+        "https://www.linkedin.com/company/digitalservicebund/",
+        "https://github.com/digitalservicebund",
+        "https://www.flickr.com/photos/digitalservicebund/albums",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "#cloud",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar",
+        "https://digitalservice.bund.de/glossar"
+      ]
+    },
+    "https:::www.digitale-verwaltung.de:SharedDocs:kurzmeldungen:Webs:DV:DE:2026:11_preis_servicestandard.html": {
+      "lastmod": "2026-12-10T12:01:52+00:00",
+      "url": "https://www.digitale-verwaltung.de/SharedDocs/kurzmeldungen/Webs/DV/DE/2026/11_preis_servicestandard.html",
+      "id": "https:::www.digitale-verwaltung.de:SharedDocs:kurzmeldungen:Webs:DV:DE:2026:11_preis_servicestandard.html",
+      "tags": [
+        "external"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "0",
+      "urls": []
+    },
+    "https:::hannover.gov.de:": {
+      "lastmod": "2026-12-10T12:01:52+00:00",
+      "url": "https://hannover.gov.de/",
+      "id": "https:::hannover.gov.de:",
+      "tags": [
+        "external"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "200",
+      "urls": []
+    },
+    "https:::region-hannover.gov.de:": {
+      "lastmod": "2026-12-10T12:01:52+00:00",
+      "url": "https://region-hannover.gov.de/",
+      "id": "https:::region-hannover.gov.de:",
+      "tags": [
+        "external"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "200",
+      "urls": []
+    },
+    "https:::www.mv-serviceportal.de:": {
+      "lastmod": "2026-12-10T12:01:52+00:00",
+      "url": "https://www.mv-serviceportal.de/",
+      "id": "https:::www.mv-serviceportal.de:",
+      "tags": [
+        "external"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "406",
+      "urls": []
+    },
+    "https:::www.service.justiz.de:nachlass": {
+      "lastmod": "2026-12-10T12:01:52+00:00",
+      "url": "https://www.service.justiz.de/nachlass",
+      "id": "https:::www.service.justiz.de:nachlass",
+      "tags": [
+        "external"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "200",
+      "urls": []
+    },
+    "https:::service.justiz.de:": {
+      "lastmod": "2026-12-10T12:01:52+00:00",
+      "url": "https://service.justiz.de/",
+      "id": "https:::service.justiz.de:",
+      "tags": [
+        "external"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 3
+      },
+      "status": "200",
+      "urls": []
+    },
+    "https:::service.justiz.de:kontopfaendung": {
+      "lastmod": "2026-12-10T12:01:52+00:00",
+      "url": "https://service.justiz.de/kontopfaendung",
+      "id": "https:::service.justiz.de:kontopfaendung",
+      "tags": [
+        "external"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "200",
+      "urls": []
+    },
+    "https:::service.justiz.de:erbschein": {
+      "lastmod": "2026-12-10T12:01:52+00:00",
+      "url": "https://service.justiz.de/erbschein",
+      "id": "https:::service.justiz.de:erbschein",
+      "tags": [
+        "external"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "200",
+      "urls": []
+    },
+    "https:::www.recht.bund.de:bgbl:1:2025:221:VO.html": {
+      "lastmod": "2026-12-10T12:01:52+00:00",
+      "url": "https://www.recht.bund.de/bgbl/1/2025/221/VO.html",
+      "id": "https:::www.recht.bund.de:bgbl:1:2025:221:VO.html",
+      "tags": [
+        "external"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "200",
+      "urls": []
+    },
+    "https:::servicestandard.gov.de:din-spec-66336:": {
+      "lastmod": "2026-12-10T12:01:52+00:00",
+      "url": "https://servicestandard.gov.de/din-spec-66336/",
+      "id": "https:::servicestandard.gov.de:din-spec-66336:",
+      "tags": [
+        "external"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "200",
+      "urls": []
+    },
+    "https:::servicestandard.gov.de:": {
+      "lastmod": "2026-12-10T12:01:52+00:00",
+      "url": "https://servicestandard.gov.de/",
+      "id": "https:::servicestandard.gov.de:",
+      "tags": [
+        "external"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 3
+      },
+      "status": "200",
+      "urls": []
+    },
+    "projekte:neues-rechtsinformationsportal": {
+      "lastmod": "2026-12-10T12:01:52+00:00",
+      "url": "https://digitalservice.bund.de/projekte/neues-rechtsinformationsportal",
+      "id": "projekte:neues-rechtsinformationsportal",
+      "tags": [
+        "sub"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "200",
+      "urls": []
+    },
+    "https:::testphase.rechtsinformationen.bund.de:": {
+      "lastmod": "2026-12-10T12:01:52+00:00",
+      "url": "https://testphase.rechtsinformationen.bund.de/",
+      "id": "https:::testphase.rechtsinformationen.bund.de:",
+      "tags": [
+        "external"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "200",
+      "urls": []
+    },
+    "https:::service.justiz.de:fluggastrechte": {
+      "lastmod": "2026-12-10T12:01:52+00:00",
+      "url": "https://service.justiz.de/fluggastrechte",
+      "id": "https:::service.justiz.de:fluggastrechte",
+      "tags": [
+        "external"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 2
+      },
+      "status": "200",
+      "urls": []
+    },
+    "https:::www.dinmedia.de:de:technische-regel:din-spec-66336:389553818": {
+      "lastmod": "2026-12-10T12:01:52+00:00",
+      "url": "https://www.dinmedia.de/de/technische-regel/din-spec-66336/389553818",
+      "id": "https:::www.dinmedia.de:de:technische-regel:din-spec-66336:389553818",
+      "tags": [
+        "external"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "403",
+      "urls": []
+    },
+    "digitalservice-demo-day-2025": {
+      "lastmod": "2026-12-10T12:01:52+00:00",
+      "url": "https://digitalservice.bund.de/digitalservice-demo-day-2025",
+      "id": "digitalservice-demo-day-2025",
+      "tags": [
+        "sub"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "200",
+      "urls": []
+    },
+    "https:::service.justiz.de:prozesskostenhilfe": {
+      "lastmod": "2026-12-10T12:01:52+00:00",
+      "url": "https://service.justiz.de/prozesskostenhilfe",
+      "id": "https:::service.justiz.de:prozesskostenhilfe",
+      "tags": [
+        "external"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "200",
+      "urls": []
+    },
+    "https:::service.justiz.de:beratungshilfe": {
+      "lastmod": "2026-12-10T12:01:52+00:00",
+      "url": "https://service.justiz.de/beratungshilfe",
+      "id": "https:::service.justiz.de:beratungshilfe",
+      "tags": [
+        "external"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "200",
+      "urls": []
+    },
+    "https:::www.onlinezugangsgesetz.de:Webs:OZG:DE:grundlagen:digitaltaugliche-gesetzgebung:digitalcheck-gesetze-tauglich-gestalten:entwicklung-digitalcheck:entwicklung-digitalcheck-node.html": {
+      "lastmod": "2026-12-10T12:01:52+00:00",
+      "url": "https://www.onlinezugangsgesetz.de/Webs/OZG/DE/grundlagen/digitaltaugliche-gesetzgebung/digitalcheck-gesetze-tauglich-gestalten/entwicklung-digitalcheck/entwicklung-digitalcheck-node.html",
+      "id": "https:::www.onlinezugangsgesetz.de:Webs:OZG:DE:grundlagen:digitaltaugliche-gesetzgebung:digitalcheck-gesetze-tauglich-gestalten:entwicklung-digitalcheck:entwicklung-digitalcheck-node.html",
+      "tags": [
+        "external"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "0",
+      "urls": []
+    },
+    "https:::www.onlinezugangsgesetz.de:SharedDocs:downloads:Webs:OZG:DE:PDFs:eckpunkte_digitalcheck_pdf.pdf;jsessionid=0678A6EFA7D2455E99F6731BC5F8636F.2_cid373?__blob=publicationFile&v=3": {
+      "lastmod": "2026-12-10T12:01:52+00:00",
+      "url": "https://www.onlinezugangsgesetz.de/SharedDocs/downloads/Webs/OZG/DE/PDFs/eckpunkte_digitalcheck_pdf.pdf;jsessionid=0678A6EFA7D2455E99F6731BC5F8636F.2_cid373?__blob=publicationFile&v=3",
+      "id": "https:::www.onlinezugangsgesetz.de:SharedDocs:downloads:Webs:OZG:DE:PDFs:eckpunkte_digitalcheck_pdf.pdf;jsessionid=0678A6EFA7D2455E99F6731BC5F8636F.2_cid373?__blob=publicationFile&v=3",
+      "tags": [
+        "external"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "0",
+      "urls": []
+    },
+    "fellowships:tech4germany": {
+      "lastmod": "2026-12-10T12:01:52+00:00",
+      "url": "https://digitalservice.bund.de/fellowships/tech4germany",
+      "id": "fellowships:tech4germany",
+      "tags": [
+        "sub"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "200",
+      "urls": []
+    },
+    "https:::www.grundsteuererklaerung-fuer-privateigentum.de": {
+      "lastmod": "2026-12-10T12:01:52+00:00",
+      "url": "https://www.grundsteuererklaerung-fuer-privateigentum.de",
+      "id": "https:::www.grundsteuererklaerung-fuer-privateigentum.de",
+      "tags": [
+        "external"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "200",
+      "urls": []
+    },
+    "https:::gesundheitsamt-2025.de:agora": {
+      "lastmod": "2026-12-10T12:01:52+00:00",
+      "url": "https://gesundheitsamt-2025.de/agora",
+      "id": "https:::gesundheitsamt-2025.de:agora",
+      "tags": [
+        "external"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "200",
+      "urls": []
+    },
+    "https:::www.steuerlotse-rente.de:": {
+      "lastmod": "2026-12-10T12:01:52+00:00",
+      "url": "https://www.steuerlotse-rente.de/",
+      "id": "https:::www.steuerlotse-rente.de:",
+      "tags": [
+        "external"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "200",
+      "urls": []
+    },
+    ":": {
+      "lastmod": "2026-12-10T12:01:52+00:00",
+      "url": "/",
+      "id": ":",
+      "tags": [
+        "external"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "0",
+      "urls": []
+    },
+    "https:::digitalservice.bund.de": {
+      "lastmod": "2026-12-10T12:01:52+00:00",
+      "url": "https://digitalservice.bund.de",
+      "id": "https:::digitalservice.bund.de",
+      "tags": [
+        "sub"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "200",
+      "urls": []
+    },
+    "projekte": {
+      "lastmod": "2026-12-10T12:01:52+00:00",
+      "url": "https://digitalservice.bund.de/projekte",
+      "id": "projekte",
+      "tags": [
+        "sub",
+        "main"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 2,
+        "referenced": 1
+      },
+      "status": "200",
+      "urls": []
+    },
+    "fellowships": {
+      "lastmod": "2026-12-10T12:01:52+00:00",
+      "url": "https://digitalservice.bund.de/fellowships",
+      "id": "fellowships",
+      "tags": [
+        "sub"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "200",
+      "urls": []
+    },
+    "presse": {
+      "lastmod": "2026-12-10T12:01:52+00:00",
+      "url": "https://digitalservice.bund.de/presse",
+      "id": "presse",
+      "tags": [
+        "sub"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "200",
+      "urls": []
+    },
+    "presse:termine": {
+      "lastmod": "2026-12-10T12:01:52+00:00",
+      "url": "https://digitalservice.bund.de/presse/termine",
+      "id": "presse:termine",
+      "tags": [
+        "sub"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "200",
+      "urls": []
+    },
+    "transparenz": {
+      "lastmod": "2026-12-10T12:01:52+00:00",
+      "url": "https://digitalservice.bund.de/transparenz",
+      "id": "transparenz",
+      "tags": [
+        "sub"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "200",
+      "urls": []
+    },
+    "glossar": {
+      "lastmod": "2026-12-10T12:01:52+00:00",
+      "url": "https://digitalservice.bund.de/glossar",
+      "id": "glossar",
+      "tags": [
+        "sub"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 118
+      },
+      "status": "200",
+      "urls": []
+    },
+    "anfahrt-und-zugaenglichkeit": {
+      "lastmod": "2026-12-10T12:01:52+00:00",
+      "url": "https://digitalservice.bund.de/anfahrt-und-zugaenglichkeit",
+      "id": "anfahrt-und-zugaenglichkeit",
+      "tags": [
+        "sub"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "200",
+      "urls": []
+    },
+    "leichte-sprache": {
+      "lastmod": "2026-12-10T12:01:52+00:00",
+      "url": "https://digitalservice.bund.de/leichte-sprache",
+      "id": "leichte-sprache",
+      "tags": [
+        "sub"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "200",
+      "urls": []
+    },
+    "gebaerdensprache": {
+      "lastmod": "2026-12-10T12:01:52+00:00",
+      "url": "https://digitalservice.bund.de/gebaerdensprache",
+      "id": "gebaerdensprache",
+      "tags": [
+        "sub"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "200",
+      "urls": []
+    },
+    "erklaerung-zur-barrierefreiheit": {
+      "lastmod": "2026-12-10T12:01:52+00:00",
+      "url": "https://digitalservice.bund.de/erklaerung-zur-barrierefreiheit",
+      "id": "erklaerung-zur-barrierefreiheit",
+      "tags": [
+        "sub"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "200",
+      "urls": []
+    },
+    "newsletter": {
+      "lastmod": "2026-12-10T12:01:52+00:00",
+      "url": "https://digitalservice.bund.de/newsletter",
+      "id": "newsletter",
+      "tags": [
+        "sub"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "200",
+      "urls": []
+    },
+    "impressum": {
+      "lastmod": "2026-12-10T12:01:52+00:00",
+      "url": "https://digitalservice.bund.de/impressum",
+      "id": "impressum",
+      "tags": [
+        "sub"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "200",
+      "urls": []
+    },
+    "datenschutz": {
+      "lastmod": "2026-12-10T12:01:52+00:00",
+      "url": "https://digitalservice.bund.de/datenschutz",
+      "id": "datenschutz",
+      "tags": [
+        "sub"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "200",
+      "urls": []
+    },
+    "footer-sitemap": {
+      "lastmod": "2026-12-10T12:01:52+00:00",
+      "url": "https://digitalservice.bund.de/footer-sitemap",
+      "id": "footer-sitemap",
+      "tags": [
+        "sub"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "200",
+      "urls": []
+    },
+    "https:::bsky.app:profile:digitalservice.bund.de": {
+      "lastmod": "2026-12-10T12:01:52+00:00",
+      "url": "https://bsky.app/profile/digitalservice.bund.de",
+      "id": "https:::bsky.app:profile:digitalservice.bund.de",
+      "tags": [
+        "external"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "200",
+      "urls": []
+    },
+    "https:::www.linkedin.com:company:digitalservicebund:": {
+      "lastmod": "2026-12-10T12:01:52+00:00",
+      "url": "https://www.linkedin.com/company/digitalservicebund/",
+      "id": "https:::www.linkedin.com:company:digitalservicebund:",
+      "tags": [
+        "external"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "200",
+      "urls": []
+    },
+    "https:::github.com:digitalservicebund": {
+      "lastmod": "2026-12-10T12:01:52+00:00",
+      "url": "https://github.com/digitalservicebund",
+      "id": "https:::github.com:digitalservicebund",
+      "tags": [
+        "external"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "200",
+      "urls": []
+    },
+    "https:::www.flickr.com:photos:digitalservicebund:albums": {
+      "lastmod": "2026-12-10T12:01:52+00:00",
+      "url": "https://www.flickr.com/photos/digitalservicebund/albums",
+      "id": "https:::www.flickr.com:photos:digitalservicebund:albums",
+      "tags": [
+        "external"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "403",
+      "urls": []
+    },
+    "#cloud": {
+      "lastmod": "2026-12-10T12:01:52+00:00",
+      "url": "#cloud",
+      "id": "#cloud",
+      "tags": [
+        "external"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "0",
+      "urls": []
+    },
+    "projekte:zentrum-fuer-legistik": {
+      "lastmod": "2026-12-11T07:24:21+00:00",
+      "url": "https://digitalservice.bund.de/projekte/zentrum-fuer-legistik",
+      "id": "projekte:zentrum-fuer-legistik",
+      "tags": [
+        "main"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 0
+      },
+      "status": "200",
+      "urls": [
+        "https://digitalservice.bund.de/projekte?category=gesetzgebung#filter",
+        "https://zfl.bund.de/",
+        "https://digitalcheck.gov.de/",
+        "mailto:zfl@digitalservice.bund.de",
+        "https://zfl.bund.de/anleitungen-und-hilfsmittel",
+        "https://zfl.bund.de/begleitungen",
+        "https://zfl.bund.de/schulungen",
+        "https://digitalcheck.gov.de/",
+        "https://digitalservice.bund.de/blog#filter",
+        "https://digitalservice.bund.de/blog/wie-wir-ki-im-zentrum-fuer-legistik-nutzen",
+        "https://digitalservice.bund.de/blog?category=gesetzgebung#filter",
+        "https://digitalservice.bund.de/blog?category=projekte#filter",
+        "https://digitalservice.bund.de/blog?category=kuenstliche-intelligenz#filter",
+        "https://digitalservice.bund.de/blog/erst-das-problem-dann-die-loesung-buerokratieabbau-im-datenrecht",
+        "https://digitalservice.bund.de/blog?category=gesetzgebung#filter",
+        "https://digitalservice.bund.de/blog?category=methoden#filter",
+        "https://digitalservice.bund.de/blog?category=projekte#filter",
+        "https://digitalservice.bund.de/blog/interdisziplinaer-zu-besseren-gesetzen",
+        "https://digitalservice.bund.de/blog?category=gesetzgebung#filter",
+        "https://digitalservice.bund.de/blog?category=projekte#filter"
+      ]
+    },
+    "projekte?category=gesetzgebung#filter": {
+      "lastmod": "2026-12-11T07:24:21+00:00",
+      "url": "https://digitalservice.bund.de/projekte?category=gesetzgebung#filter",
+      "id": "projekte?category=gesetzgebung#filter",
+      "tags": [
+        "sub"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "200",
+      "urls": []
+    },
+    "https:::zfl.bund.de:": {
+      "lastmod": "2026-12-11T07:24:21+00:00",
+      "url": "https://zfl.bund.de/",
+      "id": "https:::zfl.bund.de:",
+      "tags": [
+        "external"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "200",
+      "urls": []
+    },
+    "https:::digitalcheck.gov.de:": {
+      "lastmod": "2026-12-11T07:24:21+00:00",
+      "url": "https://digitalcheck.gov.de/",
+      "id": "https:::digitalcheck.gov.de:",
+      "tags": [
+        "external"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 2
+      },
+      "status": "200",
+      "urls": []
+    },
+    "mailto:zfl@digitalservice.bund.de": {
+      "lastmod": "2026-12-11T07:24:21+00:00",
+      "url": "mailto:zfl@digitalservice.bund.de",
+      "id": "mailto:zfl@digitalservice.bund.de",
+      "tags": [
+        "external"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "0",
+      "urls": []
+    },
+    "https:::zfl.bund.de:anleitungen-und-hilfsmittel": {
+      "lastmod": "2026-12-11T07:24:21+00:00",
+      "url": "https://zfl.bund.de/anleitungen-und-hilfsmittel",
+      "id": "https:::zfl.bund.de:anleitungen-und-hilfsmittel",
+      "tags": [
+        "external"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "200",
+      "urls": []
+    },
+    "https:::zfl.bund.de:begleitungen": {
+      "lastmod": "2026-12-11T07:24:21+00:00",
+      "url": "https://zfl.bund.de/begleitungen",
+      "id": "https:::zfl.bund.de:begleitungen",
+      "tags": [
+        "external"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "200",
+      "urls": []
+    },
+    "https:::zfl.bund.de:schulungen": {
+      "lastmod": "2026-12-11T07:24:21+00:00",
+      "url": "https://zfl.bund.de/schulungen",
+      "id": "https:::zfl.bund.de:schulungen",
+      "tags": [
+        "external"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "200",
+      "urls": []
+    },
+    "blog#filter": {
+      "lastmod": "2026-12-11T07:24:21+00:00",
+      "url": "https://digitalservice.bund.de/blog#filter",
+      "id": "blog#filter",
+      "tags": [
+        "sub"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 2
+      },
+      "status": "200",
+      "urls": []
+    },
+    "blog:wie-wir-ki-im-zentrum-fuer-legistik-nutzen": {
+      "lastmod": "2026-12-11T07:24:21+00:00",
+      "url": "https://digitalservice.bund.de/blog/wie-wir-ki-im-zentrum-fuer-legistik-nutzen",
+      "id": "blog:wie-wir-ki-im-zentrum-fuer-legistik-nutzen",
+      "tags": [
+        "sub"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "200",
+      "urls": []
+    },
+    "blog?category=gesetzgebung#filter": {
+      "lastmod": "2026-12-11T07:24:21+00:00",
+      "url": "https://digitalservice.bund.de/blog?category=gesetzgebung#filter",
+      "id": "blog?category=gesetzgebung#filter",
+      "tags": [
+        "sub"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 3
+      },
+      "status": "200",
+      "urls": []
+    },
+    "blog?category=projekte#filter": {
+      "lastmod": "2026-12-11T07:24:21+00:00",
+      "url": "https://digitalservice.bund.de/blog?category=projekte#filter",
+      "id": "blog?category=projekte#filter",
+      "tags": [
+        "sub"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 5
+      },
+      "status": "200",
+      "urls": []
+    },
+    "blog?category=kuenstliche-intelligenz#filter": {
+      "lastmod": "2026-12-11T07:24:21+00:00",
+      "url": "https://digitalservice.bund.de/blog?category=kuenstliche-intelligenz#filter",
+      "id": "blog?category=kuenstliche-intelligenz#filter",
+      "tags": [
+        "sub"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "200",
+      "urls": []
+    },
+    "blog:erst-das-problem-dann-die-loesung-buerokratieabbau-im-datenrecht": {
+      "lastmod": "2026-12-11T07:24:21+00:00",
+      "url": "https://digitalservice.bund.de/blog/erst-das-problem-dann-die-loesung-buerokratieabbau-im-datenrecht",
+      "id": "blog:erst-das-problem-dann-die-loesung-buerokratieabbau-im-datenrecht",
+      "tags": [
+        "sub"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "200",
+      "urls": []
+    },
+    "blog?category=methoden#filter": {
+      "lastmod": "2026-12-11T07:24:21+00:00",
+      "url": "https://digitalservice.bund.de/blog?category=methoden#filter",
+      "id": "blog?category=methoden#filter",
+      "tags": [
+        "sub"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 2
+      },
+      "status": "200",
+      "urls": []
+    },
+    "blog:interdisziplinaer-zu-besseren-gesetzen": {
+      "lastmod": "2026-12-11T07:24:21+00:00",
+      "url": "https://digitalservice.bund.de/blog/interdisziplinaer-zu-besseren-gesetzen",
+      "id": "blog:interdisziplinaer-zu-besseren-gesetzen",
+      "tags": [
+        "sub"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "200",
+      "urls": []
+    },
+    "projekte:bildungs-und-teilhabeleistungen": {
+      "lastmod": "2026-11-24T14:53:08+00:00",
+      "url": "https://digitalservice.bund.de/projekte/bildungs-und-teilhabeleistungen",
+      "id": "projekte:bildungs-und-teilhabeleistungen",
+      "tags": [
+        "main"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 0
+      },
+      "status": "200",
+      "urls": [
+        "https://digitalservice.bund.de/projekte?category=staatsmodernisierung#filter",
+        "https://www.bmbfsfj.bund.de/",
+        "https://www.bmbfsfj.bund.de/",
+        "https://www.but.digitalservice.dev/",
+        "https://digitalservice.bund.de/blog#filter",
+        "https://digitalservice.bund.de/blog/kostenloses-mittagessen-fuer-mehr-teilhabe-unsere-loesungsansaetze",
+        "https://digitalservice.bund.de/blog?category=design-user-research#filter",
+        "https://digitalservice.bund.de/blog?category=familie#filter",
+        "https://digitalservice.bund.de/blog?category=projekte#filter",
+        "https://digitalservice.bund.de/blog/unsere-methoden-im-kontext-der-sozialstaatsreform",
+        "https://digitalservice.bund.de/blog?category=design-user-research#filter",
+        "https://digitalservice.bund.de/blog?category=methoden#filter",
+        "https://digitalservice.bund.de/blog?category=projekte#filter"
+      ]
+    },
+    "projekte?category=staatsmodernisierung#filter": {
+      "lastmod": "2026-11-24T14:53:08+00:00",
+      "url": "https://digitalservice.bund.de/projekte?category=staatsmodernisierung#filter",
+      "id": "projekte?category=staatsmodernisierung#filter",
+      "tags": [
+        "sub"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 3
+      },
+      "status": "200",
+      "urls": []
+    },
+    "https:::www.bmbfsfj.bund.de:": {
+      "lastmod": "2026-11-24T14:53:08+00:00",
+      "url": "https://www.bmbfsfj.bund.de/",
+      "id": "https:::www.bmbfsfj.bund.de:",
+      "tags": [
+        "external"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 2
+      },
+      "status": "200",
+      "urls": []
+    },
+    "https:::www.but.digitalservice.dev:": {
+      "lastmod": "2026-11-24T14:53:08+00:00",
+      "url": "https://www.but.digitalservice.dev/",
+      "id": "https:::www.but.digitalservice.dev:",
+      "tags": [
+        "external"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "200",
+      "urls": []
+    },
+    "blog:kostenloses-mittagessen-fuer-mehr-teilhabe-unsere-loesungsansaetze": {
+      "lastmod": "2026-11-24T14:53:08+00:00",
+      "url": "https://digitalservice.bund.de/blog/kostenloses-mittagessen-fuer-mehr-teilhabe-unsere-loesungsansaetze",
+      "id": "blog:kostenloses-mittagessen-fuer-mehr-teilhabe-unsere-loesungsansaetze",
+      "tags": [
+        "sub"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "200",
+      "urls": []
+    },
+    "blog?category=design-user-research#filter": {
+      "lastmod": "2026-11-24T14:53:08+00:00",
+      "url": "https://digitalservice.bund.de/blog?category=design-user-research#filter",
+      "id": "blog?category=design-user-research#filter",
+      "tags": [
+        "sub"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 2
+      },
+      "status": "200",
+      "urls": []
+    },
+    "blog?category=familie#filter": {
+      "lastmod": "2026-11-24T14:53:08+00:00",
+      "url": "https://digitalservice.bund.de/blog?category=familie#filter",
+      "id": "blog?category=familie#filter",
+      "tags": [
+        "sub"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "200",
+      "urls": []
+    },
+    "blog:unsere-methoden-im-kontext-der-sozialstaatsreform": {
+      "lastmod": "2026-11-24T14:53:08+00:00",
+      "url": "https://digitalservice.bund.de/blog/unsere-methoden-im-kontext-der-sozialstaatsreform",
+      "id": "blog:unsere-methoden-im-kontext-der-sozialstaatsreform",
+      "tags": [
+        "sub"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "200",
+      "urls": []
+    },
+    "projekte:schneller-gruenden": {
+      "lastmod": "2026-11-19T16:10:09+00:00",
+      "url": "https://digitalservice.bund.de/projekte/schneller-gruenden",
+      "id": "projekte:schneller-gruenden",
+      "tags": [
+        "main"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 0
+      },
+      "status": "200",
+      "urls": [
+        "https://digitalservice.bund.de/projekte?category=staatsmodernisierung#filter",
+        "https://dachmarke.gov.de/",
+        "https://servicestandard.gov.de/",
+        "https://youtube-nocookie.com/embed/euO96I-mnY8?rel=0",
+        "mailto:presse@digitalservice.bund.de",
+        "https://github.com/digitalservicebund/unternehmen-one-stop-shop"
+      ]
+    },
+    "https:::dachmarke.gov.de:": {
+      "lastmod": "2026-11-19T16:10:09+00:00",
+      "url": "https://dachmarke.gov.de/",
+      "id": "https:::dachmarke.gov.de:",
+      "tags": [
+        "external"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "200",
+      "urls": []
+    },
+    "https:::youtube-nocookie.com:embed:euO96I-mnY8?rel=0": {
+      "lastmod": "2026-11-19T16:10:09+00:00",
+      "url": "https://youtube-nocookie.com/embed/euO96I-mnY8?rel=0",
+      "id": "https:::youtube-nocookie.com:embed:euO96I-mnY8?rel=0",
+      "tags": [
+        "external"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "0",
+      "urls": []
+    },
+    "mailto:presse@digitalservice.bund.de": {
+      "lastmod": "2026-11-19T16:10:09+00:00",
+      "url": "mailto:presse@digitalservice.bund.de",
+      "id": "mailto:presse@digitalservice.bund.de",
+      "tags": [
+        "external"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "0",
+      "urls": []
+    },
+    "https:::github.com:digitalservicebund:unternehmen-one-stop-shop": {
+      "lastmod": "2026-11-19T16:10:09+00:00",
+      "url": "https://github.com/digitalservicebund/unternehmen-one-stop-shop",
+      "id": "https:::github.com:digitalservicebund:unternehmen-one-stop-shop",
+      "tags": [
+        "external"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "200",
+      "urls": []
+    },
+    "projekte:agentic-ai-hub": {
+      "lastmod": "2026-11-19T16:11:33+00:00",
+      "url": "https://digitalservice.bund.de/projekte/agentic-ai-hub",
+      "id": "projekte:agentic-ai-hub",
+      "tags": [
+        "main"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 0
+      },
+      "status": "200",
+      "urls": [
+        "https://digitalservice.bund.de/projekte?category=staatsmodernisierung#filter",
+        "https://bmds.bund.de/themen/kuenstliche-intelligenz/agentic-ai-hub",
+        "https://bmds.bund.de/aktuelles/pressemitteilungen/detail/agentic-ai-hub-pilotierung-in-kommunen-startet",
+        "https://bmds.bund.de/fileadmin/BMDS/Dokumente/48-Anlage-Ergebnisbericht_Agentic_AI-Hub_.pdf",
+        "https://bmds.bund.de/aktuelles/pressemitteilungen/detail/agentic-ai-hub-zweite-runde-startet-mit-17-start-ups-und-38-kommunen",
+        "mailto:aaihub@digitalservice.bund.de"
+      ]
+    },
+    "https:::bmds.bund.de:themen:kuenstliche-intelligenz:agentic-ai-hub": {
+      "lastmod": "2026-11-19T16:11:33+00:00",
+      "url": "https://bmds.bund.de/themen/kuenstliche-intelligenz/agentic-ai-hub",
+      "id": "https:::bmds.bund.de:themen:kuenstliche-intelligenz:agentic-ai-hub",
+      "tags": [
+        "external"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "200",
+      "urls": []
+    },
+    "https:::bmds.bund.de:aktuelles:pressemitteilungen:detail:agentic-ai-hub-pilotierung-in-kommunen-startet": {
+      "lastmod": "2026-11-19T16:11:33+00:00",
+      "url": "https://bmds.bund.de/aktuelles/pressemitteilungen/detail/agentic-ai-hub-pilotierung-in-kommunen-startet",
+      "id": "https:::bmds.bund.de:aktuelles:pressemitteilungen:detail:agentic-ai-hub-pilotierung-in-kommunen-startet",
+      "tags": [
+        "external"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "200",
+      "urls": []
+    },
+    "https:::bmds.bund.de:fileadmin:BMDS:Dokumente:48-Anlage-Ergebnisbericht_Agentic_AI-Hub_.pdf": {
+      "lastmod": "2026-11-19T16:11:33+00:00",
+      "url": "https://bmds.bund.de/fileadmin/BMDS/Dokumente/48-Anlage-Ergebnisbericht_Agentic_AI-Hub_.pdf",
+      "id": "https:::bmds.bund.de:fileadmin:BMDS:Dokumente:48-Anlage-Ergebnisbericht_Agentic_AI-Hub_.pdf",
+      "tags": [
+        "external"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "200",
+      "urls": []
+    },
+    "https:::bmds.bund.de:aktuelles:pressemitteilungen:detail:agentic-ai-hub-zweite-runde-startet-mit-17-start-ups-und-38-kommunen": {
+      "lastmod": "2026-11-19T16:11:33+00:00",
+      "url": "https://bmds.bund.de/aktuelles/pressemitteilungen/detail/agentic-ai-hub-zweite-runde-startet-mit-17-start-ups-und-38-kommunen",
+      "id": "https:::bmds.bund.de:aktuelles:pressemitteilungen:detail:agentic-ai-hub-zweite-runde-startet-mit-17-start-ups-und-38-kommunen",
+      "tags": [
+        "external"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "200",
+      "urls": []
+    },
+    "mailto:aaihub@digitalservice.bund.de": {
+      "lastmod": "2026-11-19T16:11:33+00:00",
+      "url": "mailto:aaihub@digitalservice.bund.de",
+      "id": "mailto:aaihub@digitalservice.bund.de",
+      "tags": [
+        "external"
+      ],
+      "logs": [],
+      "stats": {
+        "all": 1,
+        "referenced": 1
+      },
+      "status": "0",
+      "urls": []
+    }
+  }
+}
