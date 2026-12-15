@@ -6,7 +6,7 @@ import {
 } from '@robert.tools/service-worker';
 
 const VERSION = '5';
-const CACHE_NAME = `XXX-XXX-v${VERSION}`;
+const CACHE_NAME = `digitalservice-v${VERSION}`;
 
 const CORE_ASSETS = [
     '/',

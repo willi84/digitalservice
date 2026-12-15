@@ -1,6 +1,6 @@
 {
-  "name": "eleventy-nunjucks-template",
-  "version": "1.0.1",
+  "name": "digitalservice",
+  "version": "1.0.0",
   "description": "my website",
   "main": "index.html",
   "scripts": {
@@ -19,7 +19,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/willi84/XXX-XXX.git"
+    "url": "git+https://github.com/willi84/digitalservice.git"
   },
   "keywords": [
     "website",
@@ -29,9 +29,9 @@
   "author": "Robert Willemelis",
   "license": "SEE LICENSE in LICENSE.md",
   "bugs": {
-    "url": "https://github.com/willi84/XXX-XXX/issues"
+    "url": "https://github.com/willi84/digitalservice/issues"
   },
-  "homepage": "https://github.com/willi84/XXX-XXX#readme",
+  "homepage": "https://github.com/willi84/digitalservice#readme",
   "devDependencies": {
     "@11ty/eleventy": "^1.0.0",
     "@robert.tools/cmd": "^1.0.0",
@@ -91,6 +91,7 @@
     "@robert.tools/template-component": "^1.0.1",
     "@robert.tools/typings": "^1.0.6",
     "@robert.tools/utils": "^1.3.0",
-    "@types/serviceworker": "^0.0.211"
+    "@types/serviceworker": "^0.0.211",
+    "node-html-parser": "^9.0.22"
   }
 }

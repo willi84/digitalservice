@@ -1,6 +1,6 @@
 {
-    "name": "XXX-XXX",
-    "short_name": "eleventynunjuckstemplate",
+    "name": "digitalservice",
+    "short_name": "digitalservice",
     "start_url": "/",
     "scope": "/",
     "display": "standalone",

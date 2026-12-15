@@ -1,6 +1,6 @@
 :root {
     --color-disabled: #b0b0b0;
-    --color-primary: green;
+    --color-primary: #0000FF;
     --color-white: #ffffff;
     --bg-color-primary: #202125;
     --color-svg-primary: var(--color-primary);
