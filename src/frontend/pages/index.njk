@@ -1,0 +1,38 @@
+---
+layout: base.template.njk
+title: Welcome to XXX-XXX
+navigation: true
+footer: true
+menu:
+  label: Start
+  emoji: 🏠
+  order: 10
+---
+ <div class="container-fluid my-5 text-center">
+     {{
+           component("atom/image", {
+             image: main.logo.src,
+             class: "foobar",
+             alt_prefix: main.logo.alt,
+             width: "30%",
+             height: "50%",
+             inline: true
+           })
+         }}
+ </div>
+ <div class="container my-5 text-center">
+  sample data: {{_test | dump}}
+</div>
+<div class="container my-5 text-center">
+    {% for link in main.links %}
+    {% set disabled = (link.disabled is defined and link.disabled == true) or (link.url is not defined) %}
+        {{ 
+          component("molecule/button-link", link | merge({
+            "type": link.type or "link",
+            "css_svg": "svg--secondary",
+            "disabled": disabled
+          })) 
+        }}
+    {% endfor %}
+</div>
+

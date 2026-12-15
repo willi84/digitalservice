@@ -1,0 +1,15 @@
+@import './variables/variables.css';
+@import '@robert.tools/atom-button/index.css';
+
+
+button {
+  background: var(--color-primary);
+}
+
+.svg--primary {
+  fill: var(--color-svg-primary);
+}
+
+.svg--secondary path{
+  fill: var(--color-svg-secondary);
+}

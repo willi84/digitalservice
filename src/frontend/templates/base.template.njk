@@ -1,0 +1,77 @@
+{# {%- from "@robert.tools/template-component/src/index.njk" import component -%} #}
+
+{# Base HTML, compatible with what Vite expects #}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0d6efd">
+    <title>{{title or metadata.title}}</title>
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/assets/logo.jpg">
+    <link href="/assets/bootstrap.min.css" rel="stylesheet" type="text/css">
+
+    {% if build.env == "production" %}
+        {# Add any CSS from the main script #}
+        {% viteLinkStylesheetTags config.ENTRY_FILE, config.PATH_PREFIX %}
+    {% endif %}
+</head>
+
+
+{% set mainClass = "container" if not full_content else "" %}
+<body>
+    {# Navigation #}
+    {% if navigation == true %}
+    {{
+        component("organism/navigation", {
+          id: "mainNav",
+          pages: collections.menuPages
+        })
+      }}
+      {% endif %}
+      
+    {# main content #}
+    <div class="{{mainClass}}">
+        {% if content %}
+            {{ content | safe }}
+        {% else %}
+            {# noop #}
+        {% endif %}
+    </div>
+
+
+    {% set sw_status = component("atom/sw-status", {
+         text: "Hello"
+     }) %}  
+
+    {# footer #}
+    {% if footer == true %}
+        {{
+            component("organism/footer", {
+                post_html: " · " ~ sw_status,
+                prefix: build.year ~ " " ~ main.footer.text,
+                text: main.footer.author,
+                css: "text-muted",
+                url: main.footer.url
+            })
+        }}
+    {% endif %}
+
+    <script src="/assets/bootstrap.bundle.min.js"></script>
+
+    {#  scripts #}
+    {% if build.env == "production" %}
+        {# We must read the production scripts from the Vite manifest. We defer that logic to a custom shortcode #}
+        {% viteScriptTag config.ENTRY_FILE, config.PATH_PREFIX %}
+        {% viteLegacyScriptTag config.ENTRY_FILE, config.PATH_PREFIX %}
+    {% else %}
+        {# The vite development client #}
+        <script type="module" src="{{config.HOST_VITE}}/@vite/client"></script>
+        {# The main script entry for development (pointing to vite) #}
+        <script type="module" src="{{config.HOST_VITE}}/{{config.ENTRY_FILE}}"></script>
+    {% endif %}
+</body>
+</html>

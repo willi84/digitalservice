@@ -1,0 +1,30 @@
+{
+    "logo": {
+        "src": "/assets/logo.svg",
+        "alt": "Logo Image"
+    },
+    "footer": {
+        "author": "Robert Willemelis",
+        "text": "Made with ❤️ by",
+        "url": "https://robert.berlin/"
+    },
+    "links": [
+        {
+            "text": "Github",
+            "url": "https://github.com/willi84/",
+            "target": "_blank",
+            "css_modifier": "btn-disabled",
+            "image_before": "github.svg",
+            "size": [20,20],
+            "type": "button"
+        },
+        {
+            "text": "LinkedIn",
+            "url": "https://de.linkedin.com/in/robertwillemelis",
+            "target": "_blank",
+            "image_before": "linkedin.svg",
+            "size": [20,20],
+            "type": "button"
+        }
+    ]
+}
