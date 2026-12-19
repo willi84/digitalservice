@@ -1,101 +1,177 @@
 import * as HTTP from '@robert.tools/http';
+import * as CMD from '@robert.tools/cmd';
 import { createEntry } from './stats';
+import { T_CHECKED, T_OPEN } from './utils/utils.config';
+import type { RESULT } from '../../apps/api/index.d';
 
-const host = 'http://example.com';
+const base = 'http://example.com';
+const baseLinkedin = 'http://linkedin.com';
+const hostID = 'example.com';
+const hostIDLinkedin = 'linkedin.com';
+const created = '';
+
 const lastmod = '2024-06-01';
-const link = `<a href="${host}/foo">link</a>`;
-const link2 = `<a href="${host}/bar">link</a>`;
+const urls = {
+    bar: `${base}/bar`,
+    foo: `${base}/foo`,
+    lrm: `${base}/lrm`,
+    lnk: `${baseLinkedin}/mustermann`,
+};
+const ids = {
+    bar: `${hostID}::bar`,
+    foo: `${hostID}::foo`,
+    lrm: `${hostID}::lrm`,
+    lnk: `${hostIDLinkedin}::mustermann`,
+};
+const links = {
+    foo: urls.foo,
+    bar: urls.bar,
+    lnk: urls.lnk,
+};
+const _addLinks = (links: string[]) => {
+    let content = '';
+    for (const link of links) {
+        content += `<a href="${link}">link</a>`;
+    }
+    return content;
+};
+
+const _addPage = (url: string, tags: string[] = [], linkIDs: string[] = []) => {
+    return {
+        lastmod,
+        url,
+        linkIDs,
+        logs: [],
+        tags,
+    };
+};
 
 describe('createEntry', () => {
     let getHttpStatusValueSpy: jest.SpyInstance;
     let getResponseSpy: jest.SpyInstance;
-    const content = `content<div id="main"> with ${link}${link2}<div>`;
+    let getHttpItemSpy: jest.SpyInstance;
+    let spyNetwork: jest.SpyInstance; // detect real network calls
     const FN = createEntry;
-    const BASE_FOO = { lastmod, id: 'foo', status: '200', url: `${host}/foo` };
-    const BASE_BAR = { lastmod, id: 'bar', status: '200', url: `${host}/bar` };
-    let result = { host, details: {} };
     beforeEach(() => {
         getHttpStatusValueSpy = jest
             .spyOn(HTTP, 'getHttpStatusValue')
             .mockImplementation(() => '200');
         getResponseSpy = jest
             .spyOn(HTTP, 'getResponse')
-            .mockImplementation(() => ({ content, status: 200 }));
+            .mockImplementation((url: string) => {
+                if (url === urls.lrm) {
+                    const link = _addLinks([links.foo, links.bar]);
+                    const content = `content<div id="main"> with ${link}<div>`;
+                    return { content, status: 200 };
+                }
+                const link = _addLinks([links.lnk]);
+                const content = `content<div id="main"> with ${link}<div>`;
+
+                return { content, status: 200 };
+            });
+        getHttpItemSpy = jest
+            .spyOn(HTTP, 'getHttpItem')
+            .mockImplementation(() => {
+                return { content: '', status: '200' };
+            });
+        spyNetwork = jest.spyOn(CMD, 'command');
     });
     afterEach(() => {
         getHttpStatusValueSpy.mockClear();
         getResponseSpy.mockClear();
-        result = { host, details: {} };
+        getHttpItemSpy.mockClear();
+        spyNetwork.mockRestore();
     });
     describe('top level', () => {
-        const url = `${host}/foo`;
+        const url = urls.lrm;
         const item = { url, lastmod };
+        const lastCheck = expect.any(String);
+        const stuff = { lastCheck, logs: [], ...T_CHECKED };
+        const status = '200';
+        const skip = { type: 'skipped', status: '0' };
         it('should create an entry with the correct status', () => {
-            FN(result, item, 'external');
-            const EXPECTED = {
-                host,
-                details: {
-                    foo: {
-                        ...BASE_FOO,
-                        tags: ['external'],
-                        stats: { all: 1, referenced: 0 },
-                        urls: [],
-                    },
+            const result = { base, created, pages: {}, hosts: {}, links: {} };
+            const tag = 'external';
+            FN(result, item, tag);
+            const EXPECTED: RESULT = {
+                base,
+                created,
+                hosts: {
+                    [hostID]: base,
+                    // [hostIDLinkedin]: baseLinkedin,
+                },
+                pages: {
+                    [ids.lrm]: _addPage(urls.lrm, [tag], [ids.foo, ids.bar]),
+                    [ids.foo]: _addPage(urls.foo, ['sub'], [ids.lnk]),
+                    [ids.bar]: _addPage(urls.bar, ['sub'], [ids.lnk]),
+                },
+                links: {
+                    [ids.bar]: { ...stuff, status, url: urls.bar },
+                    [ids.foo]: { ...stuff, status, url: urls.foo },
+                    [ids.lrm]: { ...stuff, status, url: urls.lrm, ...T_OPEN },
+                    [ids.lnk]: { ...stuff, ...skip, url: urls.lnk },
                 },
             };
+            expect(spyNetwork.mock.calls.length).toEqual(0);
             expect(result).toEqual(EXPECTED);
         });
         it('should create an entry with the correct status', () => {
+            const result = { base, created, pages: {}, hosts: {}, links: {} };
+            const item = { url: urls.foo, lastmod };
             FN(result, item, 'main');
             const EXPECTED = {
-                host,
-                details: {
-                    foo: {
-                        ...BASE_FOO,
-                        tags: ['main'],
-                        stats: { all: 1, referenced: 1 },
-                        urls: [`${host}/foo`, `${host}/bar`],
-                    },
-                    bar: {
-                        ...BASE_BAR,
-                        tags: ['sub'],
-                        stats: { all: 1, referenced: 1 },
-                        urls: [],
-                    },
+                base,
+                created: '',
+                hosts: {
+                    [hostID]: base,
+                    [hostIDLinkedin]: baseLinkedin,
+                },
+                pages: {
+                    [ids.foo]: _addPage(urls.foo, ['main'], [ids.lnk]),
+                    [ids.lnk]: _addPage(urls.lnk, ['external']),
+                },
+                links: {
+                    [ids.foo]: { ...stuff, status, url: urls.foo, ...T_OPEN },
+                    [ids.lnk]: { ...stuff, url: urls.lnk, ...skip },
                 },
             };
+            expect(spyNetwork.mock.calls.length).toEqual(0);
             expect(result).toEqual(EXPECTED);
         });
-        it('should update an entry with the correct status', () => {
+        it('should not update anything for the same page', () => {
+            const item = { url: urls.foo, lastmod };
             const result = {
-                host,
-                details: {
-                    foo: {
-                        ...BASE_FOO,
-                        tags: ['external'],
-                        stats: { all: 1, referenced: 1 },
-                        urls: [],
-                    },
+                base,
+                created,
+                hosts: {
+                    [hostID]: base,
+                    [hostIDLinkedin]: baseLinkedin,
+                },
+                pages: {
+                    [ids.foo]: _addPage(urls.foo, ['main']),
+                },
+                links: {
+                    [`${hostID}::foo`]: { ...stuff, status, url: urls.foo },
                 },
             };
-            FN(result, item, 'external');
+            FN(result, item, 'main');
             const EXPECTED = {
-                host,
-                details: {
-                    foo: {
-                        ...BASE_FOO,
-                        tags: ['external'],
-                        stats: { all: 2, referenced: 2 },
-                        urls: [`${host}/foo`, `${host}/bar`],
-                    },
-                    bar: {
-                        ...BASE_BAR,
-                        tags: ['sub'],
-                        stats: { all: 1, referenced: 1 },
-                        urls: [],
-                    },
+                base,
+                created,
+                hosts: {
+                    [hostID]: base,
+                    [hostIDLinkedin]: baseLinkedin,
+                },
+                pages: {
+                    [ids.foo]: _addPage(urls.foo, ['main'], [ids.lnk]),
+                    [ids.lnk]: _addPage(urls.lnk, ['external']),
+                },
+                links: {
+                    [ids.foo]: { ...stuff, status, url: urls.foo },
+                    [ids.lnk]: { ...stuff, ...skip, url: urls.lnk },
                 },
             };
+            expect(spyNetwork.mock.calls.length).toEqual(0);
             expect(result).toEqual(EXPECTED);
         });
     });

@@ -1,145 +1,67 @@
 import { LOG } from '@robert.tools/log';
-import type {
-    RESULT,
-    SITEMAP_ITEM,
-    CREATE_ENTRY_OPTS,
-} from '../../apps/api/index.d';
-import { getURLID } from '../parse/parse';
-import { getHttpStatusValue, getResponse } from '@robert.tools/http';
+import type { RESULT, SITEMAP_ITEM } from '../../apps/api/index.d';
+import { getUrlUID } from '../parse/parse';
+import { addPage, getPage, hasPage } from './utils/page/page';
+import { addHost } from './utils/utils';
 
-const HTMLParser = require('node-html-parser');
-const ua = 'Mozilla/5.0';
-const method = 'GET';
-const HTTP_OPTIONS = { forwarding: true, showLog: true, ua, method };
-
-const NOT_CHECK = [
-    'mailto:',
-    'tel:',
-    // 'https://www.linkedin.com',
-    'https://youtube-nocookie.com',
-];
-
-const getStatus = (url: string) => {
-    for (const prefix of NOT_CHECK) {
-        if (url.startsWith(prefix)) {
-            return '0';
-        }
+const getUrlFromLinkID = (linkID: string, result: RESULT) => {
+    // TODO: has own prop
+    if (result.links[linkID]) {
+        return result.links[linkID].url;
     }
-    return getHttpStatusValue(url, HTTP_OPTIONS);
+    return '';
 };
-const getContentStatus = (url: string) => {
-    for (const prefix of NOT_CHECK) {
-        if (url.startsWith(prefix)) {
-            return { status: '0', content: '' };
-        }
-    }
-    const response = getResponse(url, HTTP_OPTIONS);
-    return { status: `${response.status}`, content: response.content };
+const getUrls = (urlIDs: string[], result: RESULT) => {
+    return urlIDs
+        .map((id: string) => getUrlFromLinkID(id, result))
+        .filter((url: string) => url !== '');
 };
 
-const updateUrls = (content: string, url: string, result: RESULT) => {
-    const urlID = getURLID(url, result.host);
-    const root = HTMLParser.parse(content, {});
-    let main = root.querySelector('#main');
-    if (!main) {
-        LOG.WARN(`Main content not found for URL: ${url}`);
-        const root2 = HTMLParser.parse(content, {
-            parseNoneClosedTags: true,
-        });
-        main = root2.querySelector('#main');
-        if (!main) {
-            LOG.WARN(`Main content still not found for URL: ${url}`);
-            return;
-        } else {
-            const msg = `#Main found when fix closing tags`;
-            result.details[urlID].logs.push(msg);
-        }
-    }
-    const urls = main
-        .querySelectorAll('a')
-        .map((a: any) => a.getAttribute('href'));
-    result.details[urlID]['urls'] = urls;
-};
-
+/**
+ * 🎯 Creates an entry for the given sitemap item in the result.
+ * @param {RESULT} result ➡️ the result object to update
+ * @param {SITEMAP_ITEM} item ➡️ the sitemap item to create an entry for
+ * @param {string} type ➡️ the type of the entry (default: 'external')
+ * @param {string} ctx ➡️ the context string for logging
+ * @returns {void} 📤 no return value
+ */
 export const createEntry = (
     result: RESULT,
     item: SITEMAP_ITEM,
     type: string = 'external',
-    opts: CREATE_ENTRY_OPTS = {}
+    ctx: string = ''
 ) => {
-    // const noContent = opts['noContent'] ?? false;
-    const HOST = result.host;
-    const urlID = getURLID(item.url, HOST);
-    let content: string = '';
-    if (!result.details[urlID]) {
-        result.details[urlID] = {
-            lastmod: item.lastmod,
-            url: item.url,
-            id: urlID,
-            tags: [type],
-            logs: [],
-            stats: { all: 1, referenced: 0 },
-            status: '0',
-            urls: [],
-        };
-        if (type === 'external') {
-            result.details[urlID]['status'] = getStatus(item.url);
-        } else {
-            const { status, content: c } = getContentStatus(item.url);
-            content = c;
-            result.details[urlID]['status'] = status;
-        }
-        updateUrls(content, item.url, result);
+    const opts = { overwrite: true };
+    LOG.INFO(`${ctx} 🌐 Processing URL: ${item.url}`);
+    const url = item.url;
+    addHost(url, result);
+    // TODO: doSkip ?
+    const pageId = getUrlUID(url);
+    addPage(result, item, type, url);
+    if (hasPage(result, pageId)) {
+        LOG.OK(`${ctx} 🌐 Processing URL: ${item.url}`, opts);
     } else {
-        if (!result.details[urlID]['tags'].includes(type)) {
-            result.details[urlID]['tags'].push(type);
-        }
-        // TODO: handle internal and external
-        // console.log(result.details[urlID])
-        // const { content: c } = getContentStatus(item.url);
-        // content = c;
-        // content
-        result.details[urlID]['stats']['all'] += 1;
+        LOG.FAIL(`${ctx} 🌐 Failed to process URL: ${item.url}`, opts);
     }
-    // updateUrls(content, item.url, result);
-    for (const url of result.details[urlID]['urls']) {
-        const start = new Date().getTime();
-        if (url.startsWith(HOST)) {
-            const suburlID = getURLID(url, HOST);
-            if (!result.details[suburlID]) {
-                const status = getStatus(url);
-                result.details[suburlID] = {
-                    lastmod: item.lastmod,
-                    url,
-                    id: suburlID,
-                    tags: ['sub'],
-                    logs: [],
-                    stats: { all: 1, referenced: 1 },
-                    status,
-                    urls: [],
-                };
-            } else {
-                result.details[suburlID]['stats']['referenced'] += 1;
+    const id = getUrlUID(url);
+    const linkIDs = getPage(result, id, 'linkIDs');
+    const urls: string[] = getUrls(linkIDs, result);
+    // let i = 0;
+    // const opts = { overwrite: true };
+    for (const subUrl of urls) {
+        // if (!skipCheck(subUrl).valid) continue;
+        const subID = getUrlUID(subUrl);
+        const isInternal = subUrl.startsWith(result.base);
+        if (isInternal) {
+            // console.log(subUrl)
+            if (!hasPage(result, subID)) {
+                addPage(result, item, 'sub', subUrl);
             }
         } else {
-            const suburlID = getURLID(url, HOST);
-            if (!result.details[suburlID]) {
-                const status = getStatus(url);
-                result.details[suburlID] = {
-                    lastmod: item.lastmod,
-                    url,
-                    id: suburlID,
-                    tags: ['external'],
-                    logs: [],
-                    stats: { all: 1, referenced: 1 },
-                    status,
-                    urls: [],
-                };
-            } else {
-                result.details[suburlID]['stats']['referenced'] += 1;
+            addHost(subUrl, result);
+            if (!hasPage(result, subID)) {
+                addPage(result, item, 'external', subUrl);
             }
         }
-        const end = new Date().getTime();
-        LOG.INFO(`Processed URL ${url} in ${end - start}ms`);
     }
 };

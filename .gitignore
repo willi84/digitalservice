@@ -16,3 +16,4 @@ src/_data/emojis.json
 repos.json
 github.json
 package-lock.json
+src/_data/_*.json
