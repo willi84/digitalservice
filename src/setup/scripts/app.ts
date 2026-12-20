@@ -7,12 +7,13 @@ import {
 
 const arg = process.argv.slice(2);
 const arg1 = arg[0];
+const extraArgs = arg.slice(1);
 
 // 🧩 types
 import type { PROCESSES, TASKS } from '@robert.tools/task';
 
 // ⚓ CONSTANTS
-const processes: TASKS = [buildApp(arg1)];
+const processes: TASKS = [buildApp(arg1, extraArgs.join(' '))];
 
 // 🧪 CHECKS
 if (!checkEnv()) process.exit(1); // stop when checks fail

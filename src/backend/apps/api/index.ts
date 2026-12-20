@@ -10,7 +10,10 @@ import { proccessLinks } from '../../_shared/stats/utils/utils';
 
 const isDev = process.env.NODE_ENV !== 'production';
 const MAX: number = isDev ? 3 : 2000;
+const MAX_DURATION = isDev ? 1 : 44; // 44 minutes
 LOG.INFO(`Running in ${isDev ? 'development' : 'production'} mode. MAX:${MAX}`);
+const args = process.argv;
+const force = args.includes('force') || false;
 
 const TARGET_FILE = 'src/_data/stats.json';
 
@@ -35,8 +38,15 @@ const main = (HOST: string, file: string) => {
     const urlKey = getUrlKey(base);
     result.hosts[urlKey] = base;
     for (const item of items) {
+        const len = items.length;
         current += 1;
-        const ctx = `[${getNumFormatted(current, MAX)}/${MAX}]`;
+        const ctx = `[${getNumFormatted(current, len)}/${len}]`;
+        const duration = Date.now() - start;
+        if (duration && duration > MAX_DURATION * 60 * 1000) {
+            LOG.INFO(`Duration exceeded ${MAX_DURATION} minutes, stopping .`);
+            break;
+        }
+        // TODO: duration bigger 44min
         if (current >= MAX) {
             LOG.INFO(`Reached MAX limit of ${MAX}, stopping loop.`);
             break; // Exits the entire loop immediately
@@ -44,12 +54,19 @@ const main = (HOST: string, file: string) => {
             createEntry(result, item, 'sitemap', ctx);
         }
     }
-
+    const duration = Date.now() - start;
+    LOG.INFO(`Processed ${current} sitemap items in  [${duration}]`);
+    
     LOG.INFO('check external links');
     const startExternal = Date.now();
     let external = 0;
-
+    
     for (const urlKey in result.links) {
+        const duration = Date.now() - start;
+        if (duration && duration > MAX_DURATION * 60 * 1000) {
+            LOG.INFO(`Duration exceeded ${MAX_DURATION} minutes, stopping .`);
+            break;
+        }
         const link = result.links[urlKey];
         if (link['type'] === 'open') {
             proccessLinks([link['url']], '', result, 'external', true);
@@ -64,7 +81,7 @@ const main = (HOST: string, file: string) => {
     LOG.INFO(`⏱️ Total execution time: ${getTime(start)}`);
 };
 const hasFile = FS.exists(TARGET_FILE);
-if (!isDev || !hasFile) {
+if (!isDev || !hasFile || force) {
     const target = 'https://digitalservice.bund.de';
     main(target, TARGET_FILE);
 } else {

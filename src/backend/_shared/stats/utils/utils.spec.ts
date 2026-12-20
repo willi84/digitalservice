@@ -311,7 +311,7 @@ describe('✅ printLog()', () => {
         spyFAIL.mockRestore();
     });
     it('should print logs for skipped', () => {
-        FN('skipped', '0', URL, CTX);
+        FN('skipped', '0', URL, CTX, true);
         const EXPECTED = `[1/1] ⚪ Link skipped: "${URL}" [0]`;
         expect(spyWARN).toHaveBeenCalledWith(EXPECTED, opts);
     });

@@ -236,7 +236,8 @@ export const printLog = (
     status: string,
     link: string,
     ctx: string,
-    overwrite: boolean = true
+    overwrite: boolean = true,
+    start: number = -1
 ): void => {
     let logStatus: LogType = 'OK';
     let emoji = ' ';
@@ -252,7 +253,8 @@ export const printLog = (
             emoji = '🛢️';
         }
     }
-    const base = `${ctx} ${emoji} Link ${type}: "${link}" [${status}]`;
+    const duration = start !== -1 ? ` [${new Date().getTime() - start}ms]` : '';
+    const base = `${ctx} ${emoji} Link ${type}: "${link}" [${status}]${duration}`;
     LOG[logStatus](`${base}`, opts);
 };
 
@@ -266,6 +268,7 @@ export const proccessLinks = (
     let i = 0;
     const len = links.length;
     for (const link of links) {
+        let start = new Date().getTime();
         if (pageID !== '') {
             updatePage(result, pageID, 'linkIDs', getUrlUID(link));
         }
@@ -279,7 +282,7 @@ export const proccessLinks = (
                 const statusItem = getStatus(link, result);
                 const { status, type } = statusItem;
                 addLink(status, link, result, logs, type, true);
-                printLog(linkType, status, link, ctx);
+                printLog(linkType, status, link, ctx, true, start);
             } else {
                 const status = '-1';
                 addLink(status, link, result, logs, 'open');
@@ -288,13 +291,14 @@ export const proccessLinks = (
             const status = '0';
             // LOG.INFO(`${ctx} 🔎 checking ${linkType} link: ${link}`);
             addLink(status, link, result, logs, linkType);
-            printLog(linkType, status, link, ctx, false);
+            printLog(linkType, status, link, ctx, false, start);
         } else {
-            LOG.INFO(`${ctx} 🔎 checking ${linkType} link: ${link}`);
+            LOG.INFO(`${ctx} 🔎 checking ${linkType} Link: ${link}`);
             const statusItem = getStatus(link, result);
             const { status, type } = statusItem;
             addLink(status, link, result, logs, type);
-            printLog(type, status, link, ctx);
+            // printLog(type, status, link, ctx, false, start);
+            printLog(type, status, link, ctx, true, start);
         }
     }
 };
